@@ -1,0 +1,20 @@
+# Node dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# dotenv
+backend/.env
+
+# Dist / Build
+frontend/dist/
+backend/dist/
+
+# System files
+.DS_Store
+Thumbs.db
